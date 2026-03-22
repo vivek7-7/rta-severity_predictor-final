@@ -1,0 +1,326 @@
+{
+  "gb": {
+    "accuracy": 0.8511,
+    "weighted_f1": 0.803,
+    "macro_f1": 0.415,
+    "roc_auc": 0.664,
+    "fatal_recall": 9.68,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        0,
+        354,
+        268
+      ],
+      [
+        0,
+        1076,
+        56
+      ],
+      [
+        0,
+        3,
+        707
+      ]
+    ],
+    "feature_importance": {
+      "Number_of_casualties": 0.206502,
+      "Number_of_vehicles_involved": 0.125325,
+      "Types_of_Junction": 0.080718,
+      "Age_band_of_driver": 0.075497,
+      "Driving_experience": 0.071047,
+      "Day_of_week": 0.053314,
+      "Type_of_vehicle": 0.042989,
+      "Cause_of_accident": 0.042651,
+      "Area_accident_occured": 0.037518,
+      "Educational_level": 0.035419,
+      "Lanes_or_Medians": 0.03468,
+      "Age_band_of_casualty": 0.026136,
+      "Light_conditions": 0.024475,
+      "Pedestrian_movement": 0.022628,
+      "Vehicle_movement": 0.022183
+    }
+  },
+  "rf": {
+    "accuracy": 0.8336,
+    "weighted_f1": 0.791,
+    "macro_f1": 0.413,
+    "roc_auc": 0.682,
+    "fatal_recall": 16.13,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        15,
+        466,
+        141
+      ],
+      [
+        50,
+        994,
+        88
+      ],
+      [
+        5,
+        394,
+        311
+      ]
+    ],
+    "feature_importance": {
+      "Number_of_casualties": 0.154668,
+      "Number_of_vehicles_involved": 0.095311,
+      "Types_of_Junction": 0.079923,
+      "Age_band_of_driver": 0.078098,
+      "Driving_experience": 0.06824,
+      "Day_of_week": 0.064282,
+      "Cause_of_accident": 0.04786,
+      "Lanes_or_Medians": 0.043993,
+      "Area_accident_occured": 0.043557,
+      "Type_of_vehicle": 0.03989,
+      "Age_band_of_casualty": 0.035637,
+      "Educational_level": 0.031572,
+      "Light_conditions": 0.029237,
+      "Vehicle_movement": 0.028396,
+      "Service_year_of_vehicle": 0.027824
+    }
+  },
+  "ada": {
+    "accuracy": 0.8087000000000001,
+    "weighted_f1": 0.804,
+    "macro_f1": 0.653,
+    "roc_auc": 0.0,
+    "fatal_recall": 69.76,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        16,
+        413,
+        193
+      ],
+      [
+        40,
+        932,
+        160
+      ],
+      [
+        9,
+        309,
+        392
+      ]
+    ],
+    "feature_importance": {
+      "Number_of_vehicles_involved": 0.165157,
+      "Types_of_Junction": 0.148605,
+      "Number_of_casualties": 0.136729,
+      "Lanes_or_Medians": 0.044687,
+      "Driving_experience": 0.039418,
+      "Age_band_of_driver": 0.037292,
+      "Vehicle_movement": 0.037021,
+      "Pedestrian_movement": 0.032876,
+      "Day_of_week": 0.029895,
+      "Area_accident_occured": 0.029264,
+      "Age_band_of_casualty": 0.026773,
+      "Light_conditions": 0.02535,
+      "Casualty_class": 0.023358,
+      "Cause_of_accident": 0.021609,
+      "Educational_level": 0.021202
+    }
+  },
+  "knn": {
+    "accuracy": 0.8336,
+    "weighted_f1": 0.779,
+    "macro_f1": 0.335,
+    "roc_auc": 0.0,
+    "fatal_recall": 0.0,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        248,
+        250,
+        124
+      ],
+      [
+        452,
+        503,
+        177
+      ],
+      [
+        244,
+        287,
+        179
+      ]
+    ],
+    "feature_importance": null
+  },
+  "nb": {
+    "accuracy": 0.8251000000000001,
+    "weighted_f1": 0.766,
+    "macro_f1": 0.327,
+    "roc_auc": 0.0,
+    "fatal_recall": 0.0,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        285,
+        337,
+        0
+      ],
+      [
+        590,
+        542,
+        0
+      ],
+      [
+        334,
+        376,
+        0
+      ]
+    ],
+    "feature_importance": null
+  },
+  "svm": {
+    "accuracy": 0.6717,
+    "weighted_f1": 0.711,
+    "macro_f1": 0.341,
+    "roc_auc": 0.0,
+    "fatal_recall": 12.9,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        381,
+        214,
+        27
+      ],
+      [
+        778,
+        339,
+        15
+      ],
+      [
+        391,
+        268,
+        51
+      ]
+    ],
+    "feature_importance": null
+  },
+  "lr": {
+    "accuracy": 0.4899,
+    "weighted_f1": 0.583,
+    "macro_f1": 0.408,
+    "roc_auc": 0.0,
+    "fatal_recall": 51.61,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        293,
+        160,
+        169
+      ],
+      [
+        530,
+        330,
+        272
+      ],
+      [
+        256,
+        200,
+        254
+      ]
+    ],
+    "feature_importance": null
+  },
+  "dt": {
+    "accuracy": 0.47729999999999995,
+    "weighted_f1": 0.555,
+    "macro_f1": 0.382,
+    "roc_auc": 0.0,
+    "fatal_recall": 45.16,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        43,
+        311,
+        268
+      ],
+      [
+        109,
+        658,
+        365
+      ],
+      [
+        32,
+        303,
+        375
+      ]
+    ],
+    "feature_importance": {
+      "Number_of_casualties": 0.255838,
+      "Number_of_vehicles_involved": 0.166405,
+      "Types_of_Junction": 0.111368,
+      "Age_band_of_driver": 0.06355,
+      "Lanes_or_Medians": 0.055714,
+      "Driving_experience": 0.044953,
+      "Area_accident_occured": 0.037847,
+      "Age_band_of_casualty": 0.035192,
+      "Pedestrian_movement": 0.024962,
+      "Day_of_week": 0.02215,
+      "Type_of_vehicle": 0.022019,
+      "Road_surface_conditions": 0.020481,
+      "Light_conditions": 0.019952,
+      "Vehicle_movement": 0.019064,
+      "Cause_of_accident": 0.019027
+    }
+  },
+  "ridge": {
+    "accuracy": 0.8458,
+    "weighted_f1": 0.775,
+    "macro_f1": 0.334,
+    "roc_auc": 0.0,
+    "fatal_recall": 0.0,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        94,
+        513,
+        15
+      ],
+      [
+        167,
+        936,
+        29
+      ],
+      [
+        60,
+        607,
+        43
+      ]
+    ],
+    "feature_importance": null
+  },
+  "lasso": {
+    "accuracy": 0.8458,
+    "weighted_f1": 0.775,
+    "macro_f1": 0.334,
+    "roc_auc": 0.0,
+    "fatal_recall": 0.0,
+    "train_time": 0.0,
+    "confusion_matrix": [
+      [
+        73,
+        539,
+        10
+      ],
+      [
+        119,
+        993,
+        20
+      ],
+      [
+        43,
+        637,
+        30
+      ]
+    ],
+    "feature_importance": null
+  }
+}
